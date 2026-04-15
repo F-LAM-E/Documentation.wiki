@@ -31,3 +31,6 @@
 * Obtain LAM keys: 
 * Open an account: 
 * Buy a laptop: 
+
+# First day at LAM
+* Meet Patrice Uljasz (room O-038)
